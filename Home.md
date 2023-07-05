@@ -4,7 +4,7 @@
   
 [**如何开始**](https://github.com/Kamijouko/NareisLib/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B)  
   
-**各功能详细**  
+[**各功能详细**](https://github.com/Kamijouko/NareisLib/wiki/%E5%90%84%E5%8A%9F%E8%83%BD%E8%AF%A6%E7%BB%86)  
   
 **基础原理**  
 
