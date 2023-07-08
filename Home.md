@@ -7,4 +7,6 @@
 [**各类型详细**](https://github.com/Kamijouko/NareisLib/wiki/2%E5%90%84%E7%B1%BB%E5%9E%8B%E8%AF%A6%E7%BB%86)  
   
 [**基础原理**](https://github.com/Kamijouko/NareisLib/wiki/3%E5%9F%BA%E7%A1%80%E5%8E%9F%E7%90%86)  
+  
+**一些细节**  
 
